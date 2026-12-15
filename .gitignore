@@ -1,1 +1,13 @@
 SPECIFICATION.md
+node_modules/
+.wrangler/
+
+# Environment variables and secrets
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+
+# Environment variable templates
+!.env.example
+!.dev.vars.example
